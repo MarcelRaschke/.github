@@ -13,17 +13,19 @@ maintainers, not here.
 | Project | Description |
 | --- | --- |
 | [djjessejay.ch](https://github.com/MarcelRaschke/djjessejay.ch) | Personal site and DJ archive, deployed via GitHub Pages |
-| [jessejay.ch](https://github.com/MarcelRaschke/jessejay.ch) | Artist site |
+| [jessejay.ch](https://github.com/MarcelRaschke/jessejay.ch) | Artist site, developed in a fork of `jessejay-ch/jessejay.ch` |
 | [Blue-Dimension-](https://github.com/MarcelRaschke/Blue-Dimension-) | Radio show site |
 | [djjessejay-demos](https://github.com/MarcelRaschke/djjessejay-demos) | Web demos and hardware pages |
 | [cy8er.dev](https://github.com/MarcelRaschke/cy8er.dev) | Portfolio |
-| [Download-Artefakt](https://github.com/MarcelRaschke/Download-Artefakt) | Tooling |
 
-**Not covered — report upstream:**
+Also in scope: changes this account makes inside forks (`jessejay.ch`, `netbox`, `freqtrade`, `renovate`,
+`Download-Artefakt`) and anything specific to how a deployment here is configured or hosted.
 
-Forked repositories (`docs-v2`, `ipfs-docs`, `three.js`, `jest`, `renovate`, `netbox`, `freqtrade`, `wpt`, and similar)
-are unmodified copies of other projects. Please report vulnerabilities in their code to the project's own security
-process. If a flaw is specific to how a deployment **here** is configured, it is in scope.
+**Not covered — report upstream instead:**
+
+Upstream code in forked repositories, including `three.js`, `jest`, `wpt`, `docs-v2`, `ipfs-docs` and the projects
+above. Those are separate communities with their own security processes; a report filed here cannot reach them and
+leaves the issue unpatched for every other user.
 
 ## Supported versions
 
